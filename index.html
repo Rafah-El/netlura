@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="catalogo/css/catalogo.css">
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Quem está assistindo?</h1>
+            <button id="theme-toggle" type="button" aria-label="Alternar modo claro/escuro" aria-pressed="false" class="toggle-button">
+                <span class="toggle-knob"></span>
+            </button>
+        </header>
+
+        <section class="profiles" aria-label="Perfis de usuário">
+            <ul aria-label="Lista de perfis">
+                <li class="profile">
+                    <a href="catalogo/catalogo.html" class="perfil">            
+                    <figure>
+                        <img src="assets/perfil-1.jpg" alt="Um personagem de aparência gótica e caricata">
+                        <figcaption>Fernando</figcaption>
+                    </figure>
+                     </a>  
+                </li>
+                <li class="profile">
+                    <a href="catalogo/catalogo.html" class="perfil">
+                    <figure>
+                        <img src="assets/perfil-2.jpg" alt="Imagem de um boné azul">
+                        <figcaption>Hugo</figcaption>
+                    </figure>
+                    </a>
+                </li>
+                <li class="profile">
+                    <a href="catalogo/catalogo.html" class="perfil">
+                    <figure>
+                        <img src="assets/perfil-3.jpg" alt="Imagem de uma mulher no estilo das ilustrações de publicidade dos anos 1940">
+                        <figcaption>Alice</figcaption>
+                    </figure>
+                    </a>
+                </li>
+                <li class="profile">
+                    <a href="catalogo/catalogo.html" class="perfil">
+                    <figure>
+                        <img src="assets/perfil-4.jpg" alt="Imagem de uma mulher com cabelo azul no estilo de ilustração mangá">
+                        <figcaption>Maria</figcaption>
+                    </figure>
+                    </a>
+                </li>
+            </ul>
+        </section>
+    </main>
+    <script src="theme-toggle.js"></script>
+    <script src="catalogo/js/index.js"></script>
+</body>
+</html>
